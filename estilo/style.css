@@ -37,13 +37,15 @@ header section a img:hover {
     transition: width 0.3s, height 0.3s;
 }
 
+
+
 body {
     background-color: dimgrey;
 }
 
 section#tela-principal {
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
     min-height: 100vh;
     padding: 0 5%;
