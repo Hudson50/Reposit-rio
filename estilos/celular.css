@@ -13,4 +13,15 @@
     section#tela-principal #right img{
         min-width: 250px;
     }
+
+    
+
+    #tela-html .linha{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .linha div {
+        width: 300px;
+    }
 }
