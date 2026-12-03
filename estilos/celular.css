@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+@media screen and (max-width: 768px) {
+    section#tela-principal {
+        flex-direction: column-reverse;
+        gap: 10vw;
+    }
+
+    section#tela-principal #left {
+        padding-bottom: 50px;
+    }
+
+    section#tela-principal #right img{
+        min-width: 250px;
+    }
+}
