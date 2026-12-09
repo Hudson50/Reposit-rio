@@ -44,7 +44,7 @@ body {
 }
 
 section#tela-principal {
-    background-image: url(imagens/telaprincipal.png);
+    background-image: url(../imagens/telaprincipal.png);
     background-size: cover;
     display: flex;
     justify-content: center;
