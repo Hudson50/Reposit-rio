@@ -10,9 +10,10 @@
 }
 
 header {
-    background-color: #141414;
+    background-color: #100c0cf1;
     width: 100%;
     min-height: 60px;
+    border-bottom: 0.3px solid #1C1919;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -40,11 +41,11 @@ header section a img:hover {
 
 
 body {
-    background-color: #373737;
+    background-image: url(../imagens/fundo-portfólio.png);
+    background-size: cover;
 }
 
 section#tela-principal {
-    background-image: url(../imagens/telaprincipal.png);
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -79,7 +80,6 @@ section#tela-principal {
 
 section#tela-html {
     min-height: 100vh;
-    background-color: white;
     padding: 50px;
     display: flex;
     flex-flow: row wrap;
@@ -90,7 +90,7 @@ section#tela-html {
 section#tela-html div.caixa {
     width: 350px;
     height: 350px;
-    border: 1px solid black;
+    border: 1px solid rgb(255, 255, 255);
     display: flex;
     justify-content: space-between;
     flex-direction: column;
@@ -110,15 +110,16 @@ section#tela-html div.caixa a img{
     height: 100%;
     object-fit: cover;
     display: block;
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid rgb(255, 255, 255);
 }
 
 section#tela-html div.caixa h3 {
     padding: 0px 0px 10px 10px;
+    color: white;
 }
 
 footer {
-    background-color: rgb(61, 61, 61);
+    background-color: #100c0cf1;
     padding: 10px;
     color: white;
     text-align: center;
